@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://techguy3286.github.io/sitemap.xml
